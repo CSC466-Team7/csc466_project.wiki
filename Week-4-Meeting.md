@@ -15,3 +15,4 @@
   * If someone has extra time
 * Use of milestones
   * Decided to use them
+* Need to add everyone as Admin to repo
