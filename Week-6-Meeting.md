@@ -4,9 +4,9 @@
 * Scrum Master: Rupal Totale
 * Attendees: Ben Glossner, Ethan Zimbelman, Rupal Totale
 ## Agenda
-* Plan week 7 sprint
-* Create new issues for upcoming sprints
+* Check with Ben
+* Check with Rupal
+* Check with Ethan
 * Demo work done so far by teammates
-* Modify timeline for upcoming weeks
 ## Minutes
 * 
