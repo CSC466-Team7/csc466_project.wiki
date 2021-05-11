@@ -3,6 +3,7 @@
 * Meeting date: 5/11/2021
 * Scrum Master: Ben Glossner
 * Attendees: Ben Glossner, Ethan Zimbelman, Rupal Totale
+
 ## Agenda
 * Talk about new issues to go into the sprint
   * Setting up an intro for decision trees
@@ -12,4 +13,9 @@
   * Create more textual version (more bloggy) for the decision trees from scratch implementation
   * Edit current version of decision tree from scratch code to have less of Professor's code - make it less searchable
     * Fit the tree into a classifier that sklearn can use
+
 ## Minutes
+* Reviewing feedback after our checkpoint presentation with Dr. Anderson
+  * Required some pivot on our final product (more hands-on tutorial)
+* Discussion on the learner (user) experience for the site
+* Assigned tasks for the upcoming sprint
