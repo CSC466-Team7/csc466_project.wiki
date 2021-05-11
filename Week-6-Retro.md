@@ -10,3 +10,9 @@
 * What can be improved for next time
 
 ## Meeting Minutes
+* Reviewed issues and what people were and weren't able to finish
+* Discussed more rigorous meeting times
+  * Sprint Planning - Tuesday of first week of sprint during lab
+  * Status Meeting - Tuesday of second week of sprint during lab
+  * Retro Meeting - Tuesday of first week of *next* sprint during lab
+* Talked about presentation details
