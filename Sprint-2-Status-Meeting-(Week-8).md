@@ -11,3 +11,4 @@
 ## Minutes
 * Ethan cleaned up the landing page and also created an the _Intro to decision trees_ page. Also, created a table of contents for wiki page.
 * Ben completed writing the code for the decision trees algorithm and got the same score as sklearn (which validates the implementation).
+* Rupal demoed the github action for generating markdown files. 
