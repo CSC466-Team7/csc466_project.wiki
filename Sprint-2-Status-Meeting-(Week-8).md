@@ -9,4 +9,5 @@
 * Check with Ethan
 * Demo work done so far by teammates
 ## Minutes
+* Ethan cleaned up the landing page and also created an intro to decision trees page
 * 
