@@ -17,5 +17,6 @@ Week 5 - Midterm Lab. No meeting.
 ### Week 7-8
 
 [Week 7 - Sprint Planning](https://github.com/CSC466-Team7/csc466_project/wiki/Week-7-Sprint-Planning)
+[Week 8 - Status Meeting](https://github.com/CSC466-Team7/csc466_project/wiki/Sprint-2-Status-Meeting-\(Week-8\))
 
 ### Week 9-10
