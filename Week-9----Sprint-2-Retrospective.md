@@ -1,5 +1,5 @@
 ## Meeting logistics
-* Meeting minutes: 3:30 pm - 3:00 pm
+* Meeting minutes: 3:00 pm - 3:30 pm
 * Meeting date: 5/25/2021
 * Scrum Master: Ben Glossner
 * Attendees: Ben Glossner, Ethan Zimbelman, Rupal Totale
