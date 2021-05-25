@@ -13,5 +13,5 @@
 - Things to do:
    - Make another example with Gini index
    - Link all pages together on the home and other pages
-   - Use the existing download button to dynamically generate `download python notebook` for markdown pages
+   - Use the existing download button to dynamically generate `download python notebook` option for markdown pages
    - Fix inline code cells
