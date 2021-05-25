@@ -9,3 +9,4 @@
 * Create new sprint tasks and assign them
 
 ## Minutes
+- Talked about the nature of our deliverables: should we make a slideshow or just use the site?
