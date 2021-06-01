@@ -5,9 +5,7 @@
 * Attendees: Ben Glossner, Ethan Zimbelman, Rupal Totale
 
 ## Agenda
-* Check with Ben
-* Check with Rupal
-* Check with Ethan
-* Demo work done so far by teammates
+* Individual check-ins
+* Deliverables discussion
 
 ## Minutes
