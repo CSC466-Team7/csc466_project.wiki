@@ -9,7 +9,7 @@
 * Deliverables discussion
 
 ## Minutes
-- Ethan worked on min_split_count and is wrapping that up this week
+- Ethan worked on min_split_count and is wrapping that up the notebook for that this week
 - Ben worked on the download buttons and made a bloggy version of SK learn classifier
 - Rupal worked on fixing the links on the website and made a notebook on bagging and random forest
-- Decided on a time to meet for making deliverables
+- Finally, decided on a time to meet for making deliverables
