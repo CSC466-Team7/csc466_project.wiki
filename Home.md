@@ -3,12 +3,9 @@ Here's a little behind the scenes look for our project planning
 [Project Pitch](https://github.com/CSC466-Team7/csc466_project/wiki/Project-Pitch) - the purpose of this project and what we have planned
 
 ## Sprint Planning
-Our documentation with sprint planning is a little hectic, but here's what we have
 
 ### Sprint 1
 [Sprint Planning](https://github.com/CSC466-Team7/csc466_project/wiki/Week-4-Meeting)
-
-Week 5 - Midterm Lab. No meeting.
 
 [Status Meeting](https://github.com/CSC466-Team7/csc466_project/wiki/Week-6-Status-Meeting)
 
@@ -23,3 +20,7 @@ Week 5 - Midterm Lab. No meeting.
 [Retrospective](https://github.com/CSC466-Team7/csc466_project/wiki/Week-9----Sprint-2-Retrospective)
 
 ### Sprint 3
+
+[Sprint Planning](https://github.com/CSC466-Team7/csc466_project/wiki/Week-9-Sprint-Planning)
+
+[Status Meeting](https://github.com/CSC466-Team7/csc466_project/wiki/Week-10-Status-Meeting)
