@@ -24,3 +24,5 @@ Here's a little behind the scenes look for our project planning
 [Sprint Planning](https://github.com/CSC466-Team7/csc466_project/wiki/Week-9-Sprint-Planning)
 
 [Status Meeting](https://github.com/CSC466-Team7/csc466_project/wiki/Week-10-Status-Meeting)
+
+[Retrospective](https://github.com/CSC466-Team7/csc466_project/wiki/Sprint-3-Retrospective)
